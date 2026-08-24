@@ -90,9 +90,13 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-### 🎨 Design & UI/UX
+### 🤖 Agentic AI & Automation Tools
 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Hermes](https://img.shields.io/badge/Hermes-000000.svg?style=for-the-badge&logoColor=white)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-FF6B35.svg?style=for-the-badge&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white)
+![Multica%20AI](https://img.shields.io/badge/Multica%20AI-6C63FF.svg?style=for-the-badge&logoColor=white)
+
 
 ### ☁️ Deployment & Hosting
 
@@ -100,10 +104,9 @@
 ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
 
-### 🌍 CMS
+### 🎨 Design & UI/UX
 
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
 <br>
 
