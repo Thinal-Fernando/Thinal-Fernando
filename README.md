@@ -26,7 +26,6 @@
 <img src="./assets/sec-4.svg" width="100%" alt="World 4: High scores"/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Thinal-Fernando&show_icons=true&include_all_commits=true&count_private=true&bg_color=0E0E1C&title_color=FFD23F&icon_color=3DE3FF&text_color=F4F1FF&border_color=24244A&border_radius=0&custom_title=HIGH%20SCORES" height="170"/>
   <img src="https://streak-stats.demolab.com?user=Thinal-Fernando&background=0E0E1C&border=24244A&stroke=24244A&ring=FFD23F&fire=FF3B5C&currStreakNum=F4F1FF&sideNums=F4F1FF&currStreakLabel=3DE3FF&sideLabels=8A87B8&dates=4D4A7A&border_radius=0" height="170"/>
 </div>
 
