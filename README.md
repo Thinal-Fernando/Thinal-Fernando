@@ -25,9 +25,7 @@
 
 <img src="./assets/sec-4.svg" width="100%" alt="World 4: High scores"/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Thinal-Fernando&background=0E0E1C&border=24244A&stroke=24244A&ring=FFD23F&fire=FF3B5C&currStreakNum=F4F1FF&sideNums=F4F1FF&currStreakLabel=3DE3FF&sideLabels=8A87B8&dates=4D4A7A&border_radius=0" height="170"/>
-</div>
+<img src="https://raw.githubusercontent.com/Thinal-Fernando/Thinal-Fernando/output/high-scores.svg" width="100%" alt="High scores: total contributions, current streak and longest streak, updated hourly"/>
 
 <img src="./assets/sec-5.svg" width="100%" alt="World 5: Connect with me"/>
 

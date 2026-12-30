@@ -1,0 +1,45 @@
+name: High scores
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # publish the card
+  actions: write # keep the schedule enabled
+
+concurrency:
+  group: high-scores
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw card
+        run: python3 scripts/high_scores.py "$GITHUB_REPOSITORY_OWNER" dist/high-scores.svg
+
+      # Published as a single commit on its own branch, so main's history stays clean.
+      - name: Publish to output branch
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git add high-scores.svg
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update high scores"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+
+      # GitHub pauses schedules in repos that go 60 days without activity.
+      - name: Keep schedule enabled
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/high-scores.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
